@@ -1,7 +1,7 @@
 # Narik Metadata Framework
 
 Metadata is the heart of Narik. With metadata, you can control all parts of your application.
-For example list and properties of your entities, how a component show be displayed,
+For example list and properties of your entities, how a component should be displayed,
 where and when your data should be cached, the business for visibility of a component or command, 
 how your data must be taken from a remote server, properties of all UI component and etc.
 
