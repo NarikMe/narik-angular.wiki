@@ -75,3 +75,19 @@ Using a variable:
 
 
 ## Metadata Items
+
+Narik metadata contains many predefined sections, also you can add your custom sections and access them with **MetaDataService**.
+
+### translateItems
+
+In this section you specify localization files realeted to this module. these localization files will be downloaded
+whenever your module loaded.If your module is a lazy loaded module, their localization files also will be loaded lazily.
+
+
+for example:
+
+`
+"translateItems": ["staff-admin", "admin-share"]
+`
+
+You can find more information about Narik localization service  [Narik localization service](https://github.com/NarikMe/narik-angular/wiki/Narik-localization-service).
