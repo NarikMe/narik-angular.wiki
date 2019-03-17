@@ -10,9 +10,9 @@ You can find many amazing aspects in Narik that I'm sure you will be surprised w
  
 
 ### Metadata framework
-The main advantage of using Narik is creating an application without any code.
+The main advantage of using Narik is creating an Angular application without any code.
 Are you thinking about a code generator?!!
-No, actually you don't need any code.
+No, actually you don't need any code. (maybe some code will be required for customization)
 
 With Narik you can create your application based on **metadata** instead of code(exactly modular applications).
 To achieve this, Narik provides you with a flexible metadata framework, including metadata inheritance, metadata projection, metadata modules, etc and a metadata generator
@@ -54,12 +54,12 @@ To achieve this, Narik provides you with a flexible metadata framework, includin
 [More Information about Navigation service](https://github.com/NarikMe/narik-angular/wiki/Navigation-service)
 
 
-### Authentication and Authorization service
+### Authentication and Authorization Service
 
 [More Information about Authentication and Authorization serviceservice](https://github.com/NarikMe/narik-angular/wiki/Authentication-and-Authorization-service)
 
-### Other services, components,directives
+### Other services, components, directives
 
-[More Information about Other services, components,directives](https://github.com/NarikMe/narik-angular/wiki/general)
+[More Information about Other services, components, directives](https://github.com/NarikMe/narik-angular/wiki/general)
 
 
