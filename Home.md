@@ -19,6 +19,10 @@ To achieve this, Narik provides you with a flexible metadata framework, includin
 
 [More Information about Narik Metadata Framework](https://github.com/NarikMe/narik-angular/wiki/Narik-Metadata-Framework)
 
+### Narik modularity system
+
+[More Information about Narik modularity system](https://github.com/NarikMe/narik-angular/wiki/modularity-system)
+
 
 ### UI inheritance
 
@@ -45,5 +49,17 @@ To achieve this, Narik provides you with a flexible metadata framework, includin
 
 [More Information about Dialog  service](https://github.com/NarikMe/narik-angular/wiki/Dialog-service)
 
+### Navigation service
+
+[More Information about Navigation service](https://github.com/NarikMe/narik-angular/wiki/Navigation-service)
+
+
+### Authentication and Authorization service
+
+[More Information about Authentication and Authorization serviceservice](https://github.com/NarikMe/narik-angular/wiki/Authentication-and-Authorization-service)
+
+### Other services, components,directives
+
+[More Information about Other services, components,directives](https://github.com/NarikMe/narik-angular/wiki/general)
 
 
