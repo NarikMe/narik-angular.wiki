@@ -22,4 +22,4 @@ To achieve this, Narik provides you with a flexible metadata framework, includin
 
 ### UI inheritance
 
-[More Information about UI inheritance](https://github.com/NarikMe/narik-angular/wiki/Narik-Metadata-Framework)
+[More Information about UI inheritance](https://github.com/NarikMe/narik-angular/wiki/UI-Inheritance)
