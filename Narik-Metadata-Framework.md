@@ -80,8 +80,8 @@ Narik metadata contains many predefined sections, also you can add your custom s
 
 ### translateItems
 
-In this section you specify localization files realeted to this module. these localization files will be downloaded
-whenever your module loaded.If your module is a lazy loaded module, their localization files also will be loaded lazily.
+In this section, you specify localization files related to this module. these localization files will be downloaded
+whenever your module loaded. If your module is a lazily loaded module, their localization files also will be loaded lazily.
 
 
 for example:
@@ -91,3 +91,23 @@ for example:
 `
 
 You can find more information about Narik localization service  [Narik localization service](https://github.com/NarikMe/narik-angular/wiki/Narik-localization-service).
+
+### dataInfo
+
+
+
+### menuItems
+
+
+### dataItems
+
+### entities
+
+### views
+
+### UiDefaultOptions
+
+### toolbars
+
+
+### staticData
