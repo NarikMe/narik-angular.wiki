@@ -24,8 +24,8 @@ This can be in this way
 
 
 ### Imports
-With Imports feature you can use all or a specefic part of another JSON in your JSON.
-for example you define all UiDefaults in one JSON and use it another JSON files.
+With Imports feature you can use all or a specific part of another JSON in your JSON.
+for example, you define all UiDefaults in one JSON and use it in another JSON files.
 
 Imports:
 
@@ -43,7 +43,7 @@ Using Imported File:
 "UiDefaultOptions": ["$$uiDefaults.select", "$$uiDefaults.data-table"]
 `
 
-In above sample you add "select" and "data-table" attributes value from "ui-default-options.json"
+In the above sample, you add "select" and "data-table" attributes value from "ui-default-options.json"
 to your UiDefaultOptions' array.
 
 Another sample:
