@@ -24,7 +24,7 @@ This can be in this way
 
 
 ### Imports
-With Imports feature you can use all or a specific part of another JSON in your JSON.
+With Imports feature, you can use all or a specific part of another JSON in your JSON.
 for example, you define all UiDefaults in one JSON and use it in another JSON files.
 
 Imports:
@@ -80,7 +80,7 @@ Narik metadata contains many predefined sections, also you can add your custom s
 
 ### translateItems
 
-In this section, you specify localization files related to this module. these localization files will be downloaded
+In this section, you specify localization files related to this module. These localization files will be downloaded
 whenever your module loaded. If your module is a lazily loaded module, their localization files also will be loaded lazily.
 
 
