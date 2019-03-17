@@ -72,3 +72,6 @@ Using a variable:
         "link": "@moduleHomePath",
         "home": true
       }]`
+
+
+## Metadata Items
