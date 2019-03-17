@@ -23,3 +23,27 @@ To achieve this, Narik provides you with a flexible metadata framework, includin
 ### UI inheritance
 
 [More Information about UI inheritance](https://github.com/NarikMe/narik-angular/wiki/UI-Inheritance)
+
+
+
+### Data framework
+
+[More Information about Data framework](https://github.com/NarikMe/narik-angular/wiki/Data-framework)
+
+
+### Query service
+
+[More Information about Query service](https://github.com/NarikMe/narik-angular/wiki/Query-service)
+
+
+### UI component framework
+
+[More Information about UI component framework](https://github.com/NarikMe/narik-angular/wiki/UI-component-framework)
+
+
+### Dialog service
+
+[More Information about Dialog  service](https://github.com/NarikMe/narik-angular/wiki/Dialog-service)
+
+
+
