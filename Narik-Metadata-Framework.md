@@ -6,20 +6,69 @@ where and when your data should be cached, the business for visibility of a comp
 how your data must be taken from a remote server, properties of all UI component and etc.
 
 Metadata format in Narik is **JSON** And every module in Narik can have its own metadata.
-You can  load module metadata from static json file or dynamic json from a remote api.
+You can load module metadata from static JSON file or dynamic JSON from a remote API.
 
 ## Metadata Features
 
 ### Inheritance
 
-A metadata json can extend another metadata json. this feature can be useful when you have multiple modules
-and these modules' metadata seems to be similar with afew differnce. In this case you create a parent metadata
-and every modules exteneds from this metadadata and apply its own.
+A metadata JSON can extend another metadata JSON. this feature can be useful when you have multiple modules
+and these modules' metadata seems to be similar with a few differences. In this case, you create parent metadata
+and every module extends from this metadata and applies its own.
 
-This can be on this way
+This can be in this way
 
 `{
 "extends":"relative path to parent"
 }`
 
 
+### Imports
+With Imports feature you can use all or a specefic part of another JSON in your JSON.
+for example you define all UiDefaults in one JSON and use it another JSON files.
+
+Imports:
+
+`
+"imports": {
+    "$$dataInfo": "data-info.json",
+    "$$toolbar": "tool-bars.json",
+    "$$uiDefaults": "ui-default-options.json"
+  }
+`
+
+Using Imported File:
+
+`
+"UiDefaultOptions": ["$$uiDefaults.select", "$$uiDefaults.data-table"]
+`
+
+In above sample you add "select" and "data-table" attributes value from "ui-default-options.json"
+to your UiDefaultOptions' array.
+
+Another sample:
+
+`
+ "dataInfo": "$$dataInfo.dataInfo"
+`
+in this sample you set your dataInfo with "dataInfo" attribute value  from "data-info.json"
+
+
+### Variable
+
+You can define variables and use them inside your JSON. event if variables are used in the parent.
+
+Define a variable:
+
+`"variables": {
+    "@moduleHomePath": "../main-admin"
+  }`
+
+Using a variable:
+
+`"menuItems": [{
+        "title": "MainPage",
+        "icon": "nb-e-commerce",
+        "link": "@moduleHomePath",
+        "home": true
+      }]`
