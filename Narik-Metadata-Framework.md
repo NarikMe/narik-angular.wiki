@@ -105,7 +105,7 @@ You can find more information about Narik localization service  [Narik localizat
 
 ### views
 
-### UiDefaultOptions
+### uiDefaultOptions
 
 ### toolbars
 
