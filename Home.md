@@ -72,14 +72,14 @@ We know there are many aother types of query rather than crud that Query service
 
 ### UI component framework
 Surely at the start of developing a new application you
-face a big decision
+face a big decision.
 Which UI library should we selcet?
 
 Narik make this decision comfortable for you with providing a flexiable UI library.
 
 Actualy Narik UI library is a wrapper on famous Angular library.
 
-This causes you use UI components more comftable abd more flexible.
+This causes you use UI components more comftable and more flexible.
 
 Whenever you want to change your selected UI library you can change it only with some changes 
 
