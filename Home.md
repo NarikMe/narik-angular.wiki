@@ -38,6 +38,23 @@ Whit this feature you can create multiple components  with one html UI.
 
 ### Data framework
 
+Data plays a basic role in a data-centric application.
+Actualy in this kind of applications you work with data.
+You probably do the following actions with data:
+
+recive data from remote server or create it at clint side.
+store data on a specefic storage
+like a cache system.
+Get data from storage or provider whenever you want.
+Except be notified when data changed.
+Bind data to a UI component.
+Invalidate stored data on a custom storage on customcondition.
+
+Narik provides you two major concept in data framework:
+
+Dataprovider and DataStorage
+that with the help of these two concept you can do everythings about data.
+
 [More Information about Data framework](https://github.com/NarikMe/narik-angular/wiki/Data-framework)
 
 
