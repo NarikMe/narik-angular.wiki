@@ -20,12 +20,14 @@ To achieve this, Narik provides you with a flexible metadata framework, includin
 [More Information about Narik Metadata Framework](https://github.com/NarikMe/narik-angular/wiki/Narik-Metadata-Framework)
 
 ### Narik modularity system
+Narik provides you a modular application. this means  you can divide your application to different modules and each module has it's own metadata.
 
 [More Information about Narik modularity system](https://github.com/NarikMe/narik-angular/wiki/modularity-system)
 
 
 ### UI inheritance
-
+One of the major feature of Narik is UI inheritance.
+As you can inherit from a component ts class, you can inherit from base html file in component template.It's completely different from UI projection. 
 [More Information about UI inheritance](https://github.com/NarikMe/narik-angular/wiki/UI-Inheritance)
 
 
