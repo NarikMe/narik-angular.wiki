@@ -46,6 +46,8 @@ recive data from remote server or create it at clint side.
 store data on a specefic storage
 like a cache system.
 Get data from storage or provider whenever you want.
+Manage your application states
+with data.
 Except be notified when data changed.
 Bind data to a UI component.
 Invalidate stored data on a custom storage on customcondition.
@@ -60,10 +62,28 @@ that with the help of these two concept you can do everythings about data.
 
 ### Query service
 
+Query service is a concept very close to data service.
+With query service you can manage the way you act to remote server to get and post data.
+For example for crud actions or other things like that.
+We know there are many aother types of query rather than crud that Query service should consider.
+
 [More Information about Query service](https://github.com/NarikMe/narik-angular/wiki/Query-service)
 
 
 ### UI component framework
+Surely at the start of developing a new application you
+face a big decision
+Which UI library should we selcet?
+
+Narik make this decision comfortable for you with providing a flexiable UI library.
+
+Actualy Narik UI library is a wrapper on famous Angular library.
+
+This causes you use UI components more comftable abd more flexible.
+
+Whenever you want to change your selected UI library you can change it only with some changes 
+
+on module imports
 
 [More Information about UI component framework](https://github.com/NarikMe/narik-angular/wiki/UI-component-framework)
 
