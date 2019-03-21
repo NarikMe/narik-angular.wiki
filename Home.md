@@ -26,8 +26,9 @@ Narik provides you a modular application. this means  you can divide your applic
 
 
 ### UI inheritance
-One of the major feature of Narik is UI inheritance.
+One of the major feature of Narik is **UI inheritance**.
 As you can inherit from a component ts class, you can inherit from base html file in component template.It's completely different from UI projection. 
+
 [More Information about UI inheritance](https://github.com/NarikMe/narik-angular/wiki/UI-Inheritance)
 
 
