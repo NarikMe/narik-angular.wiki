@@ -20,17 +20,17 @@ To achieve this, Narik provides you with a flexible metadata framework, includin
 [More Information about Narik Metadata Framework](https://github.com/NarikMe/narik-angular/wiki/Narik-Metadata-Framework)
 
 ### Narik modularity system
-Narik provides you a modular application. this means  you can divide your application to different modules and each module has it's own metadata.
+Narik provides you with a modular application. this means you can divide your application to different modules and each module has its own metadata.
 
 [More Information about Narik modularity system](https://github.com/NarikMe/narik-angular/wiki/modularity-system)
 
 
 ### UI inheritance
-One of the major feature of Narik is **UI inheritance**.
-As you can inherit from a component ts class, you can inherit from base html file in component template.It's completely different from content projection. 
-In UI inheritance, unlike content projection, no need to have two differnt components, actually all part of the created UI(UI created after apply inharitance) has one ts file.
+One of the major features of Narik is **UI inheritance**.
+As you can inherit from a component ts class, you can inherit from a base HTML file in a component template. It's completely different from the content projection. 
+In UI inheritance, unlike content projection, no need to have two different components, actually all part of the created UI(UI created after apply inheritance) has one ts file.
 
-Whit this feature you can create multiple components  with one html UI.
+Whit this feature you can create multiple components with one HTML UI.
 
 [More Information about UI inheritance](https://github.com/NarikMe/narik-angular/wiki/UI-Inheritance)
 
@@ -39,23 +39,23 @@ Whit this feature you can create multiple components  with one html UI.
 ### Data framework
 
 Data plays a basic role in a data-centric application.
-Actualy in this kind of applications you work with data.
+Actually, in this kind of applications, you work with data.
 You probably do the following actions with data:
 
-recive data from remote server or create it at clint side.
-store data on a specefic storage
+receive data from a remote server or create it at client side.
+store data on specific storage
 like a cache system.
 Get data from storage or provider whenever you want.
 Manage your application states
 with data.
 Except be notified when data changed.
 Bind data to a UI component.
-Invalidate stored data on a custom storage on customcondition.
+Invalidate stored data on a custom storage on custom conditions.
 
-Narik provides you two major concept in data framework:
+Narik provides you with two major concept in data framework:
 
 Dataprovider and DataStorage
-that with the help of these two concept you can do everythings about data.
+that with the help of this two concept you can do everything about data.
 
 [More Information about Data framework](https://github.com/NarikMe/narik-angular/wiki/Data-framework)
 
@@ -63,9 +63,9 @@ that with the help of these two concept you can do everythings about data.
 ### Query service
 
 Query service is a concept very close to data service.
-With query service you can manage the way you act to remote server to get and post data.
+With query service, you can manage the way you act to the remote server to get and post data.
 For example for crud actions or other things like that.
-We know there are many aother types of query rather than crud that Query service should consider.
+We know there are many other types of the query rather than crud that Query service should consider.
 
 [More Information about Query service](https://github.com/NarikMe/narik-angular/wiki/Query-service)
 
@@ -73,13 +73,9 @@ We know there are many aother types of query rather than crud that Query service
 ### UI component framework
 Surely at the start of developing a new application you
 face a big decision.
-Which UI library should we selcet?
+Which UI library should we select?
 
-Narik make this decision comfortable for you with providing a flexiable UI library.
-
-Actualy Narik UI library is a wrapper on famous Angular library.
-
-This causes you use UI components more comftable and more flexible.
+Narik makes this decision comfortable for you with providing a flexible UI library. Actualy Narik UI library is a wrapper on famous Angular library. This causes you to use UI components more comftable and more flexible.
 
 Whenever you want to change your selected UI library you can change it only with some changes 
 
