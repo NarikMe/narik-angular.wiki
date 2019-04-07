@@ -42,7 +42,7 @@ Data plays a basic role in a data-centric application.
 Actually, in this kind of applications, you work with data.
 You probably do the following actions with data:
 
-receive data from a remote server or create it at client side.
+receive data from a remote server or create it at the client side.
 store data on specific storage
 like a cache system.
 Get data from storage or provider whenever you want.
@@ -52,10 +52,10 @@ Except be notified when data changed.
 Bind data to a UI component.
 Invalidate stored data on a custom storage on custom conditions.
 
-Narik provides you with two major concept in data framework:
+Narik provides you with two major concepts in data framework:
 
-Dataprovider and DataStorage
-that with the help of this two concept you can do everything about data.
+**DataProvider** and **DataStorage**
+that with the help of these two concepts you can do everything about data.
 
 [More Information about Data framework](https://github.com/NarikMe/narik-angular/wiki/Data-framework)
 
@@ -75,10 +75,9 @@ Surely at the start of developing a new application you
 face a big decision.
 Which UI library should we select?
 
-Narik makes this decision comfortable for you with providing a flexible UI library. Actualy Narik UI library is a wrapper on famous Angular library. This causes you to use UI components more comftable and more flexible.
+Narik makes this decision comfortable for you with providing a flexible UI library. Actually, Narik UI library is a wrapper on famous Angular libraries. This causes you to use UI components more comfortable and more flexible.
 
 Whenever you want to change your selected UI library you can change it only with some changes 
-
 on module imports
 
 [More Information about UI component framework](https://github.com/NarikMe/narik-angular/wiki/UI-component-framework)
