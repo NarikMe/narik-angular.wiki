@@ -71,8 +71,7 @@ We know there are many other types of the query rather than crud that Query serv
 
 
 ### UI component framework
-Surely at the start of developing a new application you
-face a big decision.
+Surely at the start of developing a new application, you face a big decision.
 Which UI library should we select?
 
 Narik makes this decision comfortable for you with providing a flexible UI library. Actually, Narik UI library is a wrapper on famous Angular libraries. This causes you to use UI components more comfortable and more flexible.
@@ -84,10 +83,14 @@ on module imports
 
 
 ### Dialog service
+Dialogs are very important in any application. Many times you want to display some messages, get confirm from users, display a template or a component, interact with dialogs and ... 
+Narik dialog service provides you with all of these features and above all this service is fully independent of UI library you used. 
 
 [More Information about Dialog  service](https://github.com/NarikMe/narik-angular/wiki/Dialog-service)
 
 ### Navigation service
+Angular provides you with Navigation via router and outlets. but in many cases, you want to navigate to the view in the other manner.
+for example, you want navigated view will be open in custom dialog or in a new tab and something like this.
 
 [More Information about Navigation service](https://github.com/NarikMe/narik-angular/wiki/Navigation-service)
 
