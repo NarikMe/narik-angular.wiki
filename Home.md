@@ -99,6 +99,10 @@ for example, you want navigated view will be open in custom dialog or in a new t
 
 [More Information about Authentication and Authorization serviceservice](https://github.com/NarikMe/narik-angular/wiki/Authentication-and-Authorization-service)
 
+### Commands
+[More Information about Commands](https://github.com/NarikMe/narik-angular/wiki/commands)
+
+
 ### Other services, components, directives
 
 [More Information about Other services, components, directives](https://github.com/NarikMe/narik-angular/wiki/general)
