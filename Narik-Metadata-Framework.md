@@ -2,7 +2,7 @@
 
 Metadata is the heart of Narik. With metadata, you can control all parts of your application.
 For example list and properties of your entities, how a component should be displayed,
-where and when your data should be cached, the business for visibility of a component or command, 
+where and when your data should be cached, the business for visibility of a component or command,
 how your data must be taken from a remote server, properties of all UI component and etc.
 
 Metadata format in Narik is **JSON** And every module in Narik can have its own metadata.
@@ -22,37 +22,29 @@ This can be in this way
 "extends":"relative path to parent"
 }`
 
-
 ### Imports
+
 With Imports feature, you can use all or a specific part of another JSON in your JSON.
 for example, you define all UiDefaults in one JSON and use it in another JSON files.
 
 Imports:
 
-`
-"imports": {
+`"imports": {
     "$$dataInfo": "data-info.json",
     "$$toolbar": "tool-bars.json",
     "$$uiDefaults": "ui-default-options.json"
-  }
-`
-
+  }`
 Using Imported File:
 
-`
-"UiDefaultOptions": ["$$uiDefaults.select", "$$uiDefaults.data-table"]
-`
+`"UiDefaultOptions": ["$$uiDefaults.select", "$$uiDefaults.data-table"]`
 
 In the above sample, you add "select" and "data-table" attributes value from "ui-default-options.json"
 to your UiDefaultOptions' array.
 
 Another sample:
 
-`
- "dataInfo": "$$dataInfo.dataInfo"
-`
+`"dataInfo": "$$dataInfo.dataInfo"`
 in this sample you set your dataInfo with "dataInfo" attribute value  from "data-info.json"
-
 
 ### Variable
 
@@ -73,7 +65,6 @@ Using a variable:
         "home": true
       }]`
 
-
 ## Metadata Items
 
 Narik metadata contains many predefined sections, also you can add your custom sections and access them with **MetaDataService**.
@@ -83,21 +74,15 @@ Narik metadata contains many predefined sections, also you can add your custom s
 In this section, you specify localization files related to this module. These localization files will be downloaded
 whenever your module loaded. If your module is a lazily loaded module, their localization files also will be loaded lazily.
 
-
 for example:
 
-`
-"translateItems": ["staff-admin", "admin-share"]
-`
+`"translateItems": ["staff-admin", "admin-share"]`
 
 You can find more information about Narik localization service  [Narik localization service](https://github.com/NarikMe/narik-angular/wiki/Narik-localization-service).
 
 ### dataInfo
 
-
-
 ### menuItems
-
 
 ### dataItems
 
@@ -108,6 +93,5 @@ You can find more information about Narik localization service  [Narik localizat
 ### uiDefaultOptions
 
 ### toolbars
-
 
 ### staticData
