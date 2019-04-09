@@ -17,15 +17,15 @@ This library contains base classes for Narik UI components. All other narik UI l
 [More Information about UI component framework](https://github.com/NarikMe/narik-angular/wiki/UI-component-framework)
 
 - **narik-ui-material**
-This library contains all Narik ui component wrappers for Angular Material
+This library contains all Narik UI component wrappers for Angular Material
 - **narik-ui-devextreme**
-This library contains all Narik ui component wrappers for Devextreme
+This library contains all Narik UI component wrappers for Devextreme
 - **narik-ui-ng-bootstrap**
-This library contains all Narik ui component wrappers for Ng-Bootstrap
+This library contains all Narik UI component wrappers for Ng-Bootstrap
 - **narik-ui-ngx-bootstrap**
-This library contains all Narik ui component wrappers for Ngx-Bootstrap
+This library contains all Narik UI component wrappers for Ngx-Bootstrap
 - **narik-ui-primeng**
-This library contains all Narik ui component wrappers for Primng
+This library contains all Narik UI component wrappers for Primng
 Narik **narik-client-storage**
 This library implements client-store  dataprovider.  
 [More Information about Data framework](https://github.com/NarikMe/narik-angular/wiki/Data-framework)
