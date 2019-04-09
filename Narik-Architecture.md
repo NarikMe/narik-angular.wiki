@@ -14,6 +14,9 @@ This library is like **narik-core **. Base classes and services that are needed 
 
 - **narik-ui-core**
 This library contains base classes for Narik UI components. All other narik UI libraries should inherit these library classes to create new ui component. This guarantees that all different ui library follows a unified standard and signature.
+
+[More Information about UI component framework](https://github.com/NarikMe/narik-angular/wiki/UI-component-framework)
+
 - **narik-ui-material**
 This library contains all Narik ui component wrappers for Angular Material
 - **narik-ui-devextreme**
@@ -26,9 +29,12 @@ This library contains all Narik ui component wrappers for Ngx-Bootstrap
 This library contains all Narik ui component wrappers for Primng
 Narik **narik-client-storage**
 This library implements client-store  dataprovider.
+[More Information about Data framework](https://github.com/NarikMe/narik-angular/wiki/Data-framework)
 
 - **narik-jwt-authentication**
 This library implements jwt authentication.
+
+[More Information about Authentication and Authorization serviceservice](https://github.com/NarikMe/narik-angular/wiki/Authentication-and-Authorization-service)
 
 - **narik-signalr-client**
 This library implements SignalR client .
