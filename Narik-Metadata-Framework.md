@@ -111,7 +111,7 @@ In this section, you specify attributes of data items inside module. for example
   }
 ```
 
-it means that every where  someone asks data with key "fonts" dataprovider should retrive data from "static" dataprovider and if request option is loadFromOrigin(for example in refresh) it retrives data from "remote" data provider.  
+it means that everywhere  someone asks data with key "fonts", dataProvider should retrieve data from "static" dataProvider and if request option is loadFromOrigin(for example in refresh) it retrieves data from "remote" data provider.  
 
 [More Information about Data framework](https://github.com/NarikMe/narik-angular/wiki/Data-framework)
 
@@ -264,7 +264,7 @@ or another example:
 ### views
 
 In this section you define module views and their attributes.
-Then you can navigate to this views. Some views have a related component in angular application, but many views will be created daynamicly(with information that you define here).
+Then you can navigate to this views. Some views have a related component in angular application, but many views will be created dynamically(with information that you define here).
 
 for example:
 
@@ -304,7 +304,7 @@ and another:
 ### uiDefaultOptions
 
 In this section you can define default options for your UI components.
-for example you want display SearchPanel in all datatables inside your application.
+for example you want display SearchPanel in all dataTables inside your application.
 you can do like this:
 
 ```json
@@ -332,10 +332,10 @@ Another example for change default options of "select":
 
 ### toolbars
 
-Commads play a mahor role in Narik. With them you can manage actions in your forms, easily.
+Commands play a major role in Narik. With them you can manage actions in your forms, easily.
 You do that with toolbar. You can define many toolbar in your metadata and assign them to your forms and manage their actions.
 
-Here are some exapmles:
+Here are some examples:
 
 ```json
 {
@@ -377,11 +377,11 @@ Other example:
 }
 ```
 
-In above example you create new toolbar with  inheriting "detailToolBar" and add a **seprator** and other **command** to toolbar.
+In above example you create new toolbar with  inheriting "detailToolBar" and add a **separator** and other **command** to toolbar.
 
 ### staticData
 
-One of the Narik dataproviders is **staticDataProvider**. It provides data from static data. for example for your enums or some other static data. You can define them here and easily use them in your UI components and your code.  
+One of the Narik dataProviders is **staticDataProvider**. It provides data from static data. for example for your enums or some other static data. You can define them here and easily use them in your UI components and your code.  
 
 for example:
 
@@ -408,3 +408,10 @@ for example:
 ```
 
 [More Information about Data framework](https://github.com/NarikMe/narik-angular/wiki/Data-framework)
+
+### You can see more complete Metadata example in these narik samples and starters
+
+[narik-material-starter](https://github.com/NarikMe/narik-material-starter)  
+[narik-material-demo](https://github.com/NarikMe/narik-material-demo)  
+[narik-devextreme-demo](https://github.com/NarikMe/narik-devextreme-demo)  
+[narik-devextreme-starter](https://github.com/NarikMe/narik-devextreme-starter)  

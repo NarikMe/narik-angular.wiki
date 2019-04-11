@@ -25,14 +25,14 @@ This library contains all Narik UI component wrappers for Ng-Bootstrap
 - **narik-ui-ngx-bootstrap**
 This library contains all Narik UI component wrappers for Ngx-Bootstrap
 - **narik-ui-primeng**
-This library contains all Narik UI component wrappers for Primng
+This library contains all Narik UI component wrappers for Primeng
 Narik **narik-client-storage**
-This library implements client-store  dataprovider.  
+This library implements client-store  dataProvider.  
 [More Information about Data framework](https://github.com/NarikMe/narik-angular/wiki/Data-framework)
 
 - **narik-jwt-authentication**
 This library implements jwt authentication.  
-[More Information about Authentication and Authorization serviceservice](https://github.com/NarikMe/narik-angular/wiki/Authentication-and-Authorization-service)
+[More Information about Authentication and Authorization service](https://github.com/NarikMe/narik-angular/wiki/Authentication-and-Authorization-service)
 
-- **narik-signalr-client**
+- **narik-signalR-client**
 This library implements SignalR client .
