@@ -52,7 +52,7 @@ If your Narik module is also an Angular Module(@NgModule)
 (at this time all Narik module are angular module)
 you can provide two options in Module Providers.
 
-```json
+```js
 {
     provide: MODULE_UI_KEY,
     useValue: moduleKey
