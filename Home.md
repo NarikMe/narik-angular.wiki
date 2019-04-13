@@ -12,7 +12,7 @@ You can find many amazing aspects in Narik that I'm sure you will be surprised w
 Narik framework divides to multiple libraries that each of them has a separate NPM module.
 Some of them are critical and some are optional so you can easily choose what you want from Narik.
 
-[More Information about Narik Architecture](https://github.com/NarikMe/narik-angular/wiki/Narik-Architecture)
+[More Information about Narik Architecture](https://github.com/NarikMe/narik-angular/wiki/Architecture)
 
 ### Metadata framework
 
