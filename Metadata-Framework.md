@@ -93,7 +93,7 @@ for example:
 "translateItems": ["staff-admin", "admin-share"]
 ```
 
-You can find more information about Narik localization service  [Narik localization service](https://github.com/NarikMe/narik-angular/wiki/Narik-localization-service).  
+You can find more information about Narik localization service  [Narik Localization Service](https://github.com/NarikMe/narik-angular/wiki/localization-service).  
 
 ### dataInfo
 
@@ -113,7 +113,7 @@ In this section, you specify attributes of data items inside module. for example
 
 it means that everywhere  someone asks data with key "fonts", dataProvider should retrieve data from "static" dataProvider and if request option is loadFromOrigin(for example in refresh) it retrieves data from "remote" data provider.  
 
-[More Information about Data framework](https://github.com/NarikMe/narik-angular/wiki/Data-framework)
+[More Information about Data Framework](https://github.com/NarikMe/narik-angular/wiki/Data-Framework)
 
 ### entities
 
@@ -407,7 +407,7 @@ for example:
 }
 ```
 
-[More Information about Data framework](https://github.com/NarikMe/narik-angular/wiki/Data-framework)
+[More Information about Data Framework](https://github.com/NarikMe/narik-angular/wiki/Data-Framework)
 
 ### You can see more complete Metadata example in these narik samples and starters
 
