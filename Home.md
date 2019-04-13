@@ -44,7 +44,7 @@ With this feature you can create multiple components with one HTML UI.
 ### Data framework
 
 Data plays a imoportant role in a data-centric applications.
-In these kinds of applications, you work with data and probably do the following actions with the data:
+In these kinds of applications, you work with data and probably do the following actions:
 
 * Receive data from a remote server or create it at the client side.
 * Store data on a specific storage, like a cache system.
@@ -70,7 +70,7 @@ We know there are many other types of the query rather than the crud, that the q
 
 ### UI Component Framework
 
-Surely at the beginning of developing a new application, you have to make a big decision.
+Surely at the beginning of developing a new application, you have to make a big decision:
 Which UI library should we select?
 
 Narik makes this decision easier for you with providing a flexible UI library. Actually, Narik UI library is a wrapper on famous Angular libraries. This makes you able to use UI components easier and more flexible.
@@ -82,15 +82,15 @@ on module imports.
 
 ### Dialog Service
 
-Dialogs are very important in any applications. Many times you want to display some messages, get confirmation from users, display a template or a component, interact with dialogs and ...
+Dialogs are very important in any applications. Sometimes you want to display some messages, get confirmation from users, display a template or a component, interact with dialogs and so on.
 Narik dialog service provides all of these features and above all this service is fully independent of any UI library.
 
 [More Information about Dialog  Service](https://github.com/NarikMe/narik-angular/wiki/Dialog-service)
 
 ### Navigation Service
 
-Angular provides you with Navigation via router and outlets. But in many cases, you want to navigate to the view in the other manner.
-For example, you want to navigate the view to a custom dialog or a new tab, Narik Navigation Service will handle that.
+Angular provides you with Navigation via router and outlets. But in many cases, you want to navigate to the view in some other manner.
+For example, you want to navigate the view to a custom dialog or a new tab; Narik Navigation Service will handle that.
 
 [More Information about Navigation Service](https://github.com/NarikMe/narik-angular/wiki/Navigation-service)
 
