@@ -12,7 +12,7 @@ You will find Narik interesting in many different aspects, once you read about i
 Narik framework has built up of multiple libraries that each of them has a separate NPM module.
 Some of them are mandatory and some are optional so you can easily choose what you want from Narik.
 
-[More Information about Narik Architecture](https://github.com/NarikMe/narik-angular/wiki/Architecture)
+[More Information about Narik Architecture](https://github.com/NarikMe/narik-angular/wiki/01.-Architecture)
 
 ### Metadata framework
 
@@ -23,13 +23,13 @@ No, you absolutely don't need any code. (Some coding for customization might be 
 With Narik you can create your application based on **metadata** instead of code (exactly a modular application).
 To achieve this, Narik provides you with a flexible metadata framework, including metadata inheritance, metadata projection, metadata modules, etc and a metadata generator
 
-[More Information about Narik Metadata Framework](https://github.com/NarikMe/narik-angular/wiki/Metadata-Framework)
+[More Information about Narik Metadata Framework](https://github.com/NarikMe/narik-angular/wiki/02.-Metadata-Framework)
 
 ### Narik Modularity System
 
 Narik provides you with a modular application. This means you can divide your application to different modules and each module has its own metadata.
 
-[More Information about Narik Modularity System](https://github.com/NarikMe/narik-angular/wiki/Modularity-System)
+[More Information about Narik Modularity System](https://github.com/NarikMe/narik-angular/wiki/03.-Modularity-System)
 
 ### UI Inheritance
 
@@ -39,7 +39,7 @@ In UI inheritance, unlike content projection, there is no need to have two diffe
 
 With this feature you can create multiple components with one HTML UI.
 
-[More Information about UI Inheritance](https://github.com/NarikMe/narik-angular/wiki/UI-Inheritance)
+[More Information about UI Inheritance](https://github.com/NarikMe/narik-angular/wiki/04.-UI-Inheritance)
 
 ### Data framework
 
@@ -58,7 +58,7 @@ Narik provides you with two major concepts in data framework:
 
 **DataProvider** and **DataStorage** that with the help of these two concepts you can do everything with data.
 
-[More Information about Data Framework](https://github.com/NarikMe/narik-angular/wiki/Data-Framework)
+[More Information about Data Framework](https://github.com/NarikMe/narik-angular/wiki/05.-Data-Framework)
 
 ### Query service
 
@@ -66,7 +66,7 @@ Query service is a concept that is very close to data service.
 With query service, you can manage the way you act to the remote server to get and post data, for example for crud actions or other things like that.
 We know there are many other types of the query rather than the crud, that the query service should consider.
 
-[More Information about Query Service](https://github.com/NarikMe/narik-angular/wiki/Query-service)
+[More Information about Query Service](https://github.com/NarikMe/narik-angular/wiki/06.-Query-Service)
 
 ### UI Component Framework
 
@@ -78,30 +78,30 @@ Narik makes this decision easier for you with providing a flexible UI library. A
 Whenever you want to change your selected UI library you can change it only with some changes
 on module imports.
 
-[More Information about UI Component Framework](https://github.com/NarikMe/narik-angular/wiki/UI-component-framework)
+[More Information about UI Component Framework](https://github.com/NarikMe/narik-angular/wiki/07.-UI-Component-Framework)
 
 ### Dialog Service
 
 Dialogs are very important in any applications. Sometimes you want to display some messages, get confirmation from users, display a template or a component, interact with dialogs and so on.
 Narik dialog service provides all of these features and above all this service is fully independent of any UI library.
 
-[More Information about Dialog  Service](https://github.com/NarikMe/narik-angular/wiki/Dialog-service)
+[More Information about Dialog  Service](https://github.com/NarikMe/narik-angular/wiki/08.-Dialog-Service)
 
 ### Navigation Service
 
 Angular provides you with Navigation via router and outlets. But in many cases, you want to navigate to the view in some other manner.
 For example, you want to navigate the view to a custom dialog or a new tab; Narik Navigation Service will handle that.
 
-[More Information about Navigation Service](https://github.com/NarikMe/narik-angular/wiki/Navigation-service)
+[More Information about Navigation Service](https://github.com/NarikMe/narik-angular/wiki/09.-Navigation-Service)
 
 ### Authentication and Authorization Service
 
-[More Information about Authentication and Authorization Service](https://github.com/NarikMe/narik-angular/wiki/Authentication-and-Authorization-service)
+[More Information about Authentication and Authorization Service](https://github.com/NarikMe/narik-angular/wiki/10.-Authentication-and-Authorization-Service)
 
 ### Commands
 
-[More Information about Commands](https://github.com/NarikMe/narik-angular/wiki/commands)
+[More Information about Commands](https://github.com/NarikMe/narik-angular/wiki/13.-Commands)
 
 ### Other services, components, directives
 
-[More Information about Other Services, Components, Directives](https://github.com/NarikMe/narik-angular/wiki/Other-Services,-Components,-Directives)
+[More Information about Other Services, Components, Directives](https://github.com/NarikMe/narik-angular/wiki/14.-Other-Services,-Components,-Directives)
