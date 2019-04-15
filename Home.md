@@ -35,9 +35,9 @@ Narik provides you with a modular application. This means you can divide your ap
 
 One of the major features of Narik is **UI inheritance**.
 As you can inherit from a component ts class, you can inherit from a base HTML file in a component template. It's completely different from the content projection.
-In UI inheritance, unlike content projection, there is no need to have two different components; Actually all parts of the created UI (the UI created after applying inheritance) has one ts file.
+In UI inheritance, unlike content projection, there is no need to have two different components; Actually, all parts of the created UI (the UI created after applying inheritance) has one ts file.
 
-With this feature you can create multiple components with one HTML UI.
+With this feature, you can create multiple components with one HTML UI.
 
 [More Information about UI Inheritance](https://github.com/NarikMe/narik-angular/wiki/04.-UI-Inheritance)
 
@@ -47,10 +47,10 @@ Data plays a imoportant role in a data-centric applications.
 In these kinds of applications, you work with data and probably do the following actions:
 
 * Receive data from a remote server or create it at the client side.
-* Store data on a specific storage, like a cache system.
+* Store data on specific storage, like a cache system.
 * Get data from storage or provider whenever you want.
 * Manage your application states with data.
-* Except be notified when data changes.
+* Except is notified when data changes.
 * Bind data to a UI component.
 * Invalidate stored data on a custom storage on custom conditions.
 
@@ -82,7 +82,7 @@ on module imports.
 
 ### Dialog Service
 
-Dialogs are very important in any applications. Sometimes you want to display some messages, get confirmation from users, display a template or a component, interact with dialogs and so on.
+Dialogs are very important in many applications. Sometimes you want to display some messages, get confirmation from users, display a template or a component, interact with dialogs and so on.
 Narik dialog service provides all of these features and above all this service is fully independent of any UI library.
 
 [More Information about Dialog  Service](https://github.com/NarikMe/narik-angular/wiki/08.-Dialog-Service)
