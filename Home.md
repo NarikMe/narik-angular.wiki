@@ -3,7 +3,7 @@
 ## **Overview**
 
 Narik is a framework that helps you create your Angular project more creatively in **less time**.
-You will find Narik interesting in many different aspects, once you read about it and use it.
+You will find Narik interesting in many different aspects, once you use it.
 
 ## Narik Different Aspects
 
