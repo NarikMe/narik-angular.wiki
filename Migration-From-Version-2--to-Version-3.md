@@ -7,6 +7,7 @@
 2. change Narik dependencies from ```narik-```  format to ```@narik/``` format.
 (All Narik Packages Moved to @narik scope.)
 * In package.json file.
+* In all source files ( import ... from "")
 * In  angular.json (styles)
 * In extra-webpack.config.js
 * In ts.config ('paths' section (if you have))
