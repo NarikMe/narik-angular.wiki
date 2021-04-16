@@ -31,15 +31,15 @@ Narik provides you with a modular application. This means you can divide your ap
 
 [More Information about Narik Modularity System](https://github.com/NarikMe/narik-angular/wiki/03.-Modularity-System)
 
-### UI Inheritance
+### UI Layout
 
-One of the major features of Narik is **UI inheritance**.
+One of the major features of Narik is **UI Layout**.
 As you can inherit from a component ts class, you can inherit from a base HTML file in a component template. It's completely different from the content projection.
-In UI inheritance, unlike content projection, there is no need to have two different components; Actually, all parts of the created UI (the UI created after applying inheritance) has one ts file.
+In UI Layout, unlike content projection, there is no need to have two different components; Actually, all parts of the created UI (the UI created after applying layout) has one ts file.
 
 With this feature, you can create multiple components with one HTML UI.
 
-[More Information about UI Inheritance](https://github.com/NarikMe/narik-angular/wiki/04.-UI-Inheritance)
+[More Information about UI Layout](https://github.com/NarikMe/narik-angular/wiki/04.-UI-Layout)
 
 ### Data framework
 

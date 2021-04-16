@@ -7,7 +7,7 @@
     * [Architecture](https://github.com/NarikMe/narik-angular/wiki/01.-Architecture)
     * [Metadata Framework](https://github.com/NarikMe/narik-angular/wiki/02.-Metadata-Framework)
     * [Modularity System](https://github.com/NarikMe/narik-angular/wiki/03.-Modularity-System)
-    * [UI Inheritance](https://github.com/NarikMe/narik-angular/wiki/04.-UI-Inheritance)
+    * [UI Layout](https://github.com/NarikMe/narik-angular/wiki/04.-UI-Layout)
     * [Data Framework](https://github.com/NarikMe/narik-angular/wiki/05.-Data-Framework)
     * [Query Service](https://github.com/NarikMe/narik-angular/wiki/06.-Query-Service)
     * [Dialog Service](https://github.com/NarikMe/narik-angular/wiki/08.-Dialog-Service)
